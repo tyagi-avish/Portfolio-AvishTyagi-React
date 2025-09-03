@@ -1,0 +1,187 @@
+:root{
+  --box-shadow:5px 5px 10px 0px rgba(135, 239, 7, 0.5);
+  --bg-color:rgb(40,47,97);
+}
+
+body{
+  background-image: url('./assets/background.png');
+  /* background-color: rgb(11, 26, 51); */
+  color: white;
+}
+
+a{
+  text-decoration: none;
+  color: white;
+}
+
+/* Navbar Section */
+
+
+.nav_bar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between ;
+}
+
+.nav_bar  .nav_items{
+  padding: 16px;
+  font-size: 1.2rem;
+  font-weight: bold;
+
+}
+
+.nav_bar  .nav_items:hover{
+  border-bottom: 3px solid yellow;
+}
+
+/* Home Section */
+
+.home{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80vh;
+}
+
+.home .left{
+  background-color: var(--bg-color);
+  width: 620px;
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px  solid yellow;
+  box-shadow: var(--box-shadow);
+}
+.home .right .img{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color: yellow; */
+  /* width: 350px;
+  height: 350px; */
+}
+
+.home .right .img img{
+  width: 280px;
+  height: 280px;
+  border: 5px solid yellow;
+  border-radius: 100%;
+  cursor: pointer;
+  animation-name: superman;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+
+
+@keyframes superman{
+  0%{
+    background-color: blue;
+    transform: translate(0px 0px);
+    box-shadow: 10px 10px 100px 50px blue;
+
+  }
+  25%{
+    background-color: rgb(239, 244, 11);
+    
+    box-shadow: 10px 10px 100px 50px rgb(239, 244, 11);
+
+  }
+  50%{
+    background-color: rgb(12, 12, 199);
+    transform: translate(0px 10px);
+    box-shadow: 10px 10px 100px 50px rgb(12, 12, 199);  
+
+  }
+  75%{
+    background-color: rgb(130, 217, 160);
+    
+    box-shadow: 10px 10px 100px 50px rgb(130, 217, 160); 
+    
+
+  }
+  100%{
+    background-color: rgb(50, 55, 205);
+    transform: translate(0px -0px);
+    box-shadow: 10px 10px 100px 50px rgb(50, 55, 205);
+
+  }
+}
+
+
+/* Internship section  */
+.ex{
+  width: 900px;
+}
+
+.ex-items{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--bg-color);
+  margin: 20px;
+  padding: 30px;
+  width: 800px;
+  border-radius: 10px;
+  border: 1px solid yellow;
+  box-shadow: var(--box-shadow);
+}
+
+/* SKILLS */
+
+.skills{
+  width: 900px;
+}
+
+.skills .items{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 800px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.skills .items .item{
+  width: calc(33.33%);
+  background-color: lightblue;
+  margin: 20px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid yellow;
+  box-shadow: var(--box-shadow);
+}
+
+.skills .items .item img{
+  width: 70px;
+}
+
+
+/* Contact section */
+
+.conatct-icon{
+  height: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.conatct-icon .items{
+  background-color: black;
+  margin: 10px;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+  border: 1px solid yellow;
+}
+
+.conatct-icon .items .icons {
+  font-size: 2rem;
+  color: greenyellow ;
+}
+.conatct-icon .items:hover{
+  background-color: var(--bg-color);
+  box-shadow: var(--box-shadow);
+}

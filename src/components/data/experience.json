@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "role": "Frontend Developer Intern",
+    "organisation": "Octanet",
+    "startDate": "Oct, 2023",
+    "endDate": "Nov, 2023",
+    "location": "Virtual",
+    "experiences": [
+      "Worked with REST APIs to display dynamic data on the frontend. "
+    ],
+    "imageSrc": "company/Octanet.png"
+  }
+]
