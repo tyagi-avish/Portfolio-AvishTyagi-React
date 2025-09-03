@@ -5,13 +5,14 @@ import experience from "./data/experience.json"
 const Experience = () => {
   return (
     <>
-      <div className='container ex'>
+      <div className='container ex ' id='experience'>
         <h1>INTERNSHIP</h1>
         {
           experience.map((data)=>{
             return(
               <>
-                <div key={data.id} className='ex-items  text-center'>
+                <div key={data.id} className='ex-items  text-center' data-aos="zoom-in"
+       data-aos-duration="1000">
                 <div className='left'>
                   <img src={`/src/assets/${data.imageSrc}`} alt='Octanet'/>
                 </div>
